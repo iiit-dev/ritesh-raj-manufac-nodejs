@@ -1,0 +1,27 @@
+{
+  "name": "products-api",
+  "version": "1.0.0",
+  "description": "REST API for managing products with Prisma, Zod validation, and flaky pricing service",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate deploy",
+    "postinstall": "prisma generate"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^5.19.0",
+    "express": "^4.18.2",
+    "nodemon": "^3.1.10",
+    "p-retry": "^6.2.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "prisma": "^5.19.0"
+  }
+}
